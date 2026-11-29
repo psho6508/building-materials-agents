@@ -596,6 +596,18 @@
       "status": "pending",
       "message_id": 200,
       "created_at": "2026-11-29T01:27:07.526165+09:00"
+    },
+    "897aa0ba44": {
+      "id": "897aa0ba44",
+      "topic": "“겨울철 창문 물 맺히는 게 정상?” 결로, 그냥 닦기만 하면 안 되는 이유",
+      "source": "naver_news_rank",
+      "rank": 3,
+      "reason": "겨울철 결로 문제는 집수리/방수 자재와 직접 연결되는 생활 밀착 이슈입니다.",
+      "angle": "결로 발생 원인과 집에서 할 수 있는 단열재·환기 자재를 활용한 셀프 해결법 소개",
+      "suggested_action": "both",
+      "status": "pending",
+      "message_id": 202,
+      "created_at": "2026-11-29T11:42:47.594575+09:00"
     }
   }
 }
