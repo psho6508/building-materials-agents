@@ -620,6 +620,30 @@
       "status": "pending",
       "message_id": 211,
       "created_at": "2026-12-04T19:51:17.463143+09:00"
+    },
+    "f577f4d858": {
+      "id": "f577f4d858",
+      "topic": "'눈 온다더니' 웬 장대비…12월 요란한 겨울 호우, 왜",
+      "source": "naver_news_rank",
+      "rank": 6,
+      "reason": "겨울철 예상 밖의 폭우는 주택 누수·방수 문제를 유발할 수 있어 집수리 수요와 직결됩니다.",
+      "angle": "겨울 호우 대비 지붕·창틀 누수 점검 및 방수 자재 추천 콘텐츠",
+      "suggested_action": "blog",
+      "status": "pending",
+      "message_id": 215,
+      "created_at": "2026-12-06T01:39:13.380423+09:00"
+    },
+    "0263d8d962": {
+      "id": "0263d8d962",
+      "topic": "‘12월에 20도’ 역대 최강 엘니뇨, 내년 봄까지 간다",
+      "source": "naver_news_rank",
+      "rank": 14,
+      "reason": "이상 고온으로 인한 날씨 변동성은 결로·곰팡이 등 예상치 못한 집수리 이슈를 증가시킬 수 있습니다.",
+      "angle": "이상기후 시즌 결로·곰팡이 예방 및 환기/제습 자재 가이드",
+      "suggested_action": "blog",
+      "status": "pending",
+      "message_id": 216,
+      "created_at": "2026-12-06T01:39:13.380423+09:00"
     }
   }
 }
