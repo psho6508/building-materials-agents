@@ -644,6 +644,18 @@
       "status": "pending",
       "message_id": 216,
       "created_at": "2026-12-06T01:39:13.380423+09:00"
+    },
+    "e1440e2c17": {
+      "id": "e1440e2c17",
+      "topic": "겨울 날씨 뒤흔든 '사상 최강 엘니뇨'...\"아직 정점 안 왔다\"",
+      "source": "naver_news_rank",
+      "rank": 13,
+      "reason": "이상기후로 인한 한파 심화 전망은 동파 방지 및 단열 보강 수요와 직결된다",
+      "angle": "엘니뇨發 혹한 대비 수도관 동파 예방 및 단열재 시공 체크리스트 콘텐츠",
+      "suggested_action": "blog",
+      "status": "pending",
+      "message_id": 222,
+      "created_at": "2026-12-07T21:21:08.146125+09:00"
     }
   }
 }
