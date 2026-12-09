@@ -680,6 +680,18 @@
       "status": "pending",
       "message_id": 226,
       "created_at": "2026-12-09T04:51:27.452985+09:00"
+    },
+    "7e364d1845": {
+      "id": "7e364d1845",
+      "topic": "weather",
+      "source": "google_trends_kr",
+      "rank": 1,
+      "reason": "날씨 트렌드는 한파/장마 등 계절성 집수리 이슈(동파, 누수 등)와 자연스럽게 연결됨",
+      "angle": "다가오는 한파 대비 수도관 동파 방지 및 보온재 셀프 시공법 안내",
+      "suggested_action": "blog",
+      "status": "pending",
+      "message_id": 229,
+      "created_at": "2026-12-10T07:51:39.396400+09:00"
     }
   }
 }
