@@ -704,6 +704,18 @@
       "status": "pending",
       "message_id": 237,
       "created_at": "2026-12-15T18:00:46.174574+09:00"
+    },
+    "0356530188": {
+      "id": "0356530188",
+      "topic": "은마아파트",
+      "source": "google_trends_kr",
+      "rank": 3,
+      "reason": "재건축 이슈로 유명한 노후 아파트는 실제로 누수, 배관 노후화, 리모델링 수요가 큰 대표 사례임",
+      "angle": "노후 아파트 리모델링 전 체크해야 할 배관/방수/전기 자재 점검 가이드 콘텐츠",
+      "suggested_action": "blog",
+      "status": "pending",
+      "message_id": 239,
+      "created_at": "2026-12-16T14:18:56.678041+09:00"
     }
   }
 }
