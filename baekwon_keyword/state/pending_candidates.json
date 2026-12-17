@@ -728,6 +728,18 @@
       "status": "pending",
       "message_id": 242,
       "created_at": "2026-12-17T10:57:24.697097+09:00"
+    },
+    "d42819d47c": {
+      "id": "d42819d47c",
+      "topic": "세탁기",
+      "source": "google_trends_kr",
+      "rank": 10,
+      "reason": "세탁기 설치나 교체 시 급수/배수 호스 연결, 수전 교체 등 집수리 자재 수요와 직접 연관됨",
+      "angle": "세탁기 설치 전 꼭 확인해야 할 수전·배수관 체크리스트 콘텐츠로 셀프 설치 고객 공략",
+      "suggested_action": "blog",
+      "status": "pending",
+      "message_id": 244,
+      "created_at": "2026-12-17T17:59:11.622380+09:00"
     }
   }
 }
