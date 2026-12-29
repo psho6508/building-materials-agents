@@ -992,6 +992,18 @@
       "status": "pending",
       "message_id": 299,
       "created_at": "2026-12-29T06:45:11.615309+09:00"
+    },
+    "8aeb54a6ad": {
+      "id": "8aeb54a6ad",
+      "topic": "설치 기사 명함도 '가짜'…중고 거래 '매너온도'의 반전",
+      "source": "naver_news_rank",
+      "rank": 4,
+      "reason": "중고 거래로 집수리·설치 기사를 구하는 소비자들이 실제로 겪는 가짜 기사 사기 이슈와 직접 연결된다.",
+      "angle": "수전·보일러·전기 설치 시 믿을 수 있는 기사 구별법과 동네 철물점을 통한 안전한 시공 업체 연결의 장점을 소개하는 콘텐츠",
+      "suggested_action": "blog",
+      "status": "pending",
+      "message_id": 302,
+      "created_at": "2026-12-30T01:02:59.599487+09:00"
     }
   }
 }
