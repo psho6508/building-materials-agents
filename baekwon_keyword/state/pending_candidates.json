@@ -1016,6 +1016,18 @@
       "status": "pending",
       "message_id": 307,
       "created_at": "2026-12-31T11:00:15.986879+09:00"
+    },
+    "5d17cdbd0d": {
+      "id": "5d17cdbd0d",
+      "topic": "14cm 폭설에 강풍까지‥도로 마비되고 지붕 날아가",
+      "source": "naver_news_rank",
+      "rank": 9,
+      "reason": "폭설과 강풍으로 인한 지붕 파손은 한파철 주택 유지보수 및 지붕/외벽 보강 수요와 직접 연결된다",
+      "angle": "한파·폭설 대비 지붕 누수 점검 및 보강 자재(방수시트, 고정철물) 구매 가이드 콘텐츠 제작",
+      "suggested_action": "blog",
+      "status": "pending",
+      "message_id": 313,
+      "created_at": "2027-01-02T04:09:59.150811+09:00"
     }
   }
 }
